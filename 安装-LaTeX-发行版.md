@@ -1,2 +1,2 @@
 - 下载 [texlive.iso](https://mirror.ctan.org/systems/texlive/Images/texlive.iso) 进行安装
-- [MiKTeX](https://miktex.org/download)
+- 下载 [MiKTeX](https://miktex.org/download)
