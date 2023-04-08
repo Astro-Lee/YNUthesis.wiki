@@ -1,0 +1,1 @@
+下载 [texlive.iso](https://mirror.ctan.org/systems/texlive/Images/texlive.iso) 进行安装
